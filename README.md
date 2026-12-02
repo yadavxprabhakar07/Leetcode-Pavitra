@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/0029-divide-two-integers) |
 | [0231-power-of-two](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/0231-power-of-two) |
+| [0263-ugly-number](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/0263-ugly-number) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-count-commas-in-range](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/3875-construct-uniform-parity-array-i) |
