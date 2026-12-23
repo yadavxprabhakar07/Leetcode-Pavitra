@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/1394-find-lucky-integer-in-an-array) |
+| [2262-total-appeal-of-a-string](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2262-total-appeal-of-a-string](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/2262-total-appeal-of-a-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/0055-jump-game) |
 | [0678-valid-parenthesis-string](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/0678-valid-parenthesis-string) |
+| [2262-total-appeal-of-a-string](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/2262-total-appeal-of-a-string) |
 ## Bracket Sequences
 |  |
 | ------- |
