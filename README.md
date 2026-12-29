@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2295-replace-elements-in-an-array](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3360-stone-removal-game](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
 |  |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/0029-divide-two-integers) |
 | [0231-power-of-two](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/0263-ugly-number) |
+| [3360-stone-removal-game](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-count-commas-in-range](https://github.com/yadavxprabhakar07/Leetcode-Pavitra/tree/master/3870-count-commas-in-range) |
